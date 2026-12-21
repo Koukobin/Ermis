@@ -130,7 +130,7 @@ jobs:
           PUB_CACHE: /home/runner/work/Ermis/Ermis/ErmisClient/Mobile/ermis_client/.pub-cache # Required to match F-Droid pub cache path
 
       - name: Upload APKs to Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           tag_name: ${{ needs.init.outputs.tag }}
           generate_release_notes: true
